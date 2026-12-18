@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "pearlpredict",
+	"version": "${version}",
+	"name": "Pearl Predictor",
+	"description": "Előrejelzi, hova dobják az ender pearlt, és (késleltetéssel) utánadob a boss baron szereplő játékosnak.",
+	"authors": ["Te"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["hu.pearlpredict.PearlPredictClient"],
+		"modmenu": ["hu.pearlpredict.ModMenuIntegration"]
+	},
+	"mixins": ["pearlpredict.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
